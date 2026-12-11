@@ -15,9 +15,14 @@ Open [http://localhost:3000](http://localhost:3000) for the doctor desk. Open [h
 
 The server creates `data/appointments.json` when the first appointment is registered. To use another port, set `PORT` before starting the server.
 
+## Live demo
+
+- [Doctor desk](https://keshavsoft-appointment-assessment.onrender.com)
+- [Waiting-room display](https://keshavsoft-appointment-assessment.onrender.com/display.html)
+
 ## Deploy a live demo
 
-This repository includes a Render Blueprint in `render.yaml`. After pushing the repository to GitHub, sign in to [Render](https://render.com), create a new Blueprint deployment, and select this repository. Render will build and start the web service; use the resulting `onrender.com` URL for the doctor desk and append `/display.html` for the waiting-room screen.
+The current service is deployed from the Render Blueprint in `render.yaml`. To recreate it, sign in to [Render](https://render.com), create a new Blueprint deployment, and select this repository.
 
 The free web service may sleep when idle, so the first request can take a little while to load. Its local filesystem is temporary: appointment JSON data can be lost when the service restarts or redeploys. Use a persistent disk on a supported plan before relying on this for real appointment records.
 
