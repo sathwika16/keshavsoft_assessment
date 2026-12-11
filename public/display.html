@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2f">
+  <title>Waiting Room | CareFlow</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/display.js" defer></script>
+</head>
+<body class="display-page">
+  <header class="display-topbar">
+    <a class="brand display-brand" href="/" aria-label="CareFlow home">
+      <span class="brand-mark">+</span>
+      <span>care<span class="brand-light">flow</span></span>
+    </a>
+    <div class="display-clinic">CITY CARE CLINIC <span>•</span> GENERAL MEDICINE</div>
+    <div class="display-live"><span class="live-dot"></span> LIVE QUEUE</div>
+  </header>
+  <main class="display-shell">
+    <section class="called-card" aria-live="polite">
+      <p class="display-eyebrow"><span class="pulse-dot"></span> NOW SERVING</p>
+      <div class="called-number" id="called-number">—</div>
+      <div class="called-divider"></div>
+      <h1 id="called-name">Welcome</h1>
+      <p class="called-instruction" id="called-instruction">Your appointment will appear here when called.</p>
+      <div class="display-status" id="display-status">Please take a seat</div>
+    </section>
+    <section class="display-footer">
+      <div><span class="display-clock" id="display-clock"></span><span class="clock-label">LOCAL TIME</span></div>
+      <div class="display-help">Please listen for your appointment number</div>
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">♫ <span>Enable sound</span></button>
+    </section>
+  </main>
+  <div class="display-brand-line"><span>CARE</span>FLOW <i>•</i> YOUR HEALTH, IN GOOD HANDS</div>
+</body>
+</html>

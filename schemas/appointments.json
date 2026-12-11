@@ -1,0 +1,11 @@
+{
+  "columns": [
+    { "field": "pk", "primary": true, "type": "number", "isConsider": false },
+    { "field": "appointmentNumber", "type": "string", "isConsider": false },
+    { "field": "name", "type": "string", "isConsider": false },
+    { "field": "mobile", "type": "string", "isConsider": false },
+    { "field": "status", "type": "string", "isConsider": false },
+    { "field": "createdAt", "type": "string", "isConsider": false },
+    { "field": "updatedAt", "type": "string", "isConsider": false }
+  ]
+}

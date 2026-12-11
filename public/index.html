@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Clinic Desk | Appointments</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/doctor.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Clinic Desk home">
+      <span class="brand-mark">+</span>
+      <span>care<span class="brand-light">flow</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="nav-active" href="/">Doctor desk</a>
+      <a href="/display.html" target="_blank" rel="noreferrer">Waiting room display ↗</a>
+    </nav>
+    <div class="live-indicator"><span class="live-dot"></span> System online</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">CLINIC OPERATIONS</p>
+        <h1>Doctor desk</h1>
+        <p class="muted">Register patients and manage today's appointments.</p>
+      </div>
+      <a class="button button-secondary" href="/display.html" target="_blank" rel="noreferrer">Open waiting room display <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="stats-grid" aria-label="Appointment summary">
+      <article class="stat-card">
+        <span class="stat-icon icon-blue">▤</span>
+        <div><p>Total appointments</p><strong id="total-count">0</strong></div>
+      </article>
+      <article class="stat-card">
+        <span class="stat-icon icon-amber">◷</span>
+        <div><p>Waiting</p><strong id="waiting-count">0</strong></div>
+      </article>
+      <article class="stat-card">
+        <span class="stat-icon icon-green">✓</span>
+        <div><p>Completed</p><strong id="completed-count">0</strong></div>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel registration-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">NEW PATIENT</p>
+            <h2>Register appointment</h2>
+          </div>
+          <span class="panel-icon">＋</span>
+        </div>
+        <p class="muted panel-intro">Add patient details to issue a queue number.</p>
+        <form id="registration-form">
+          <label for="patient-name">Patient name</label>
+          <input id="patient-name" name="name" type="text" maxlength="80" autocomplete="name" placeholder="e.g. Aanya Sharma" required>
+          <label for="patient-mobile">Mobile number</label>
+          <input id="patient-mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. +91 98765 43210" required>
+          <button class="button button-primary full-width" type="submit"><span aria-hidden="true">＋</span> Register patient</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+
+      <article class="panel appointments-panel">
+        <div class="panel-heading list-heading">
+          <div>
+            <p class="eyebrow">TODAY'S QUEUE</p>
+            <h2>Appointments <span class="count-pill" id="list-count">0</span></h2>
+          </div>
+          <span class="muted small" id="last-updated">Live updates on</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>APPOINTMENT</th><th>PATIENT</th><th>STATUS</th><th>ACTION</th></tr>
+            </thead>
+            <tbody id="appointment-rows"></tbody>
+          </table>
+          <div class="empty-state" id="empty-state">
+            <span class="empty-icon">▤</span>
+            <strong>No appointments yet</strong>
+            <span>Registered patients will appear here.</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>CareFlow Clinic Queue <span>•</span> Simple, calm, connected care</footer>
+</body>
+</html>
