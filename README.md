@@ -42,4 +42,10 @@ No other runtime dependencies are used. The HTTP server, SSE updates, and notifi
 
 ## Screenshots
 
-Add screenshots of the doctor desk and waiting-room display here before submission.
+### Doctor desk
+
+![Doctor desk showing a called appointment](./screenshots/doctor-desk.png)
+
+### Waiting-room display
+
+![Waiting-room display showing the current appointment](./screenshots/waiting-room-display.png)
